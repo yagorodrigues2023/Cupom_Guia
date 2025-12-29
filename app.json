@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "Cupom_Guia",
+    "name": "Cupom Guia",
     "slug": "Cupom_Guia",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -10,21 +10,26 @@
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#FB8F00"
     },
     "ios": {
       "supportsTablet": true
     },
     "android": {
       "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
+        "backgroundColor": "#FB8F00"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.yagorodrigues.Cupom_Guia"
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "fdcfed8b-49f2-4523-b2e0-fdc4e69346ac"
+      }
     }
   }
 }
