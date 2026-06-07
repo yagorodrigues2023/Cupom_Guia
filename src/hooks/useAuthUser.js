@@ -21,7 +21,7 @@ const AuthUser = () => {
     const temOito = password.length >= 8;
     const igual = password === conPasswordConfirm;
 
-    return temMaiuscula && temNumero && temOito && igual;
+    return [temMaiuscula && temNumero && temOito && igual];
   };
 
   // Função para cadastro
